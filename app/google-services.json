@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1021054420858",
+    "project_id": "nsda-3by-msir",
+    "storage_bucket": "nsda-3by-msir.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1021054420858:android:4e64e0b3ca139669aeb8c3",
+        "android_client_info": {
+          "package_name": "com.example.nsda_msir"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDYEH2PS8VmRzw7LFHq4QlRjZf9yHLGoe4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
